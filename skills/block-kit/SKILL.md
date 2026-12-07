@@ -133,6 +133,7 @@ Based on the developer's description:
      - `references/data-display-design.md` for numbers and records: choosing between `section` fields, `table`, `data_table`, and `data_visualization` charts, and presenting each clearly.
      - `references/agent-progress-design.md` for showing an agent's work with `plan` and `task_card` blocks or streamed task updates.
      - `references/human-in-the-loop.md` for approval gates, approving several proposed actions in one message, clarifying choices, and edit-before-send.
+     - `references/handoff-design.md` for work that changes hands between agents or goes back to a person: a custody card showing who holds the work, handing back at an agent's limit, taking work back, and a Home tab of who's holding what.
    - Check `references/common-patterns.md` if the request matches a common pattern; start from the template instead of building from scratch.
    - Defer reading individual component pages until Step 4, when you build each block's fields.
 2. Propose a numbered block outline. For example:
